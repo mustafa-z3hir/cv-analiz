@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.db
+*.sqlite
+*.exe
+dist/
+build/
+SONUCLAR/
+bozkurt_db.json
+.DS_Store
+Thumbs.db
